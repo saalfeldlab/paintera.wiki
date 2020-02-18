@@ -19,7 +19,7 @@ I recommend to follow the following protocol:
  6. Checkout and pull the latest [saalfeldlab/paintera-cmd](https://github.com/saalfeldlab/paintera-cmd) master 
  7. Modify `_paintera_version` in `paintera/version.py` to the current release. Replace `'dev0'` with `''` for the release version.
  8. Test locally, i.e. run `pip install --user .` from the project root directory and check the output of `paintera --version`. Optionally, also do a quick sanity check with a new or existing project. The `paintera` command will be located in `$HOME/.local/bin`.
- 9. Create a [source distribution](https://docs.python.org/3/distutils/sourcedist.html#creating-a-source-distribution): python setup.py sdist
+ 9. Create a [source distribution](https://docs.python.org/3/distutils/sourcedist.html#creating-a-source-distribution): `python setup.py sdist`
  10. Upload source distribution to PyPI: `twine upload dist/paintera-$version.tar.gz`
  11. Make a release commit with a tag and push
  12. Bump to the next development version
