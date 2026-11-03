@@ -29,14 +29,15 @@ Welcome to the Paintera Wiki!
         - Expand/Shrink/Smooth
         - Fill2D/Fill3D
 
-    > [!WARNING]
-    > Be careful when accepting a shape interpolation volume annotation over a volume containing locked segments, or 
-    > filtered out IDs via the Segment Filter Whitelist/Blacklist. It may result in large portions of the annotation not being
-    > applied if it is over a locked ID, a blacklisted ID, or if your whitelist IDs don't include the IDs you are intended to 
-    > annotate over.
-    >
-    > If you realize this during shape interpolation, before accepting the interpolation volume, you can modify the `Label Mask`
-    > configuration in `Mode Settings` in the bottom right of the panel. 
+> [!WARNING]
+>
+> Be careful when accepting a shape interpolation volume annotation over a volume containing locked segments, or 
+> filtered out IDs via the Segment Filter Whitelist/Blacklist. It may result in large portions of the annotation not being
+> applied if it is over a locked ID, a blacklisted ID, or if your whitelist IDs don't include the IDs you are intended to 
+> annotate over.
+>
+> If you realize this during shape interpolation, before accepting the interpolation volume, you can modify the `Label Mask`
+> configuration in `Mode Settings` in the bottom right of the panel. 
 
 6. "**Metrics > Export IDs...**" Menu action
 7. Certain known invalid states will trigger warning notifications when attempting an invalid action
