@@ -18,7 +18,7 @@ a locked ID selected. There is an override to allow painting over locked labels 
 
 >Painting over an ID before and after locking it
 > 
->![Painting over an ID before and after locking it](lock-paint.gif)
+>![Painting over an ID before and after locking it](features/lock-paint.gif)
 
 #### Segment Filter
 

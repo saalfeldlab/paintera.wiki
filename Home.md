@@ -17,7 +17,7 @@ Welcome to the Paintera Wiki!
     - "Go To" and "Unlock" buttons
 3. Locked Segment visibility toggleable with `D`
 4. Locking segments with `L` now toggles lock state for all selected segments
-5. Segment Filter Whitelist/Blacklist (read more: [Label Mask](features/Label-Mask))
+5. Segment Filter Whitelist/Blacklist (read more: [Label Mask](Label-Mask))
     - Whitelist
         - When toggled on, annotations will only be accepted over segment IDs specified in the ID field.
     - Blacklist
